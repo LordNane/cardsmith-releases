@@ -31,7 +31,13 @@ Don't share the data pack: it's for your personal decks only.
 
 **Tabletop Sim** (in the top bar) turns a project into a deck you can spawn from TTS's **Saved Objects**.
 
-**Upload images for online play** puts the card images on your own GitHub account, so the other players can see them. It needs the [GitHub CLI](https://cli.github.com/) installed and signed in (`gh auth login`). If you only play on your own PC, untick it.
+**Upload images for online play** puts the card images on your own GitHub account, so the other players can see them. It needs **Git** and the **GitHub CLI**, once:
+
+1. Open a terminal (Windows key, type `cmd`, Enter) and run `winget install Git.Git`, then `winget install GitHub.cli`.
+2. Close the terminal, open a new one and run `gh auth login`. Pick GitHub.com, HTTPS, and log in with a web browser.
+3. Restart Cardsmith.
+
+The first upload makes a public repo `<your GitHub name>/cardsmith-tts` on your account for the images. If you only play on your own PC, untick the switch instead.
 
 ## Problems
 
